@@ -21,7 +21,8 @@ When I'm not coding, I'm probably gaming or plugging yet another gadget into a R
 - ⚛️ **Modern React & TypeScript apps**: fast, clean web and desktop apps built with React, Next.js, Vite and Electron
 - 🎙️ **Local voice assistants**: speech in, speech out, fully offline with Whisper, Piper and Ollama
 - 📈 **Honest backtesting**: trading ideas tested without look-ahead bias or wishful thinking
-- 🖥️ **Hardware hacking**: writing my own drivers and animated dashboards for tiny USB displays
+- 🖥️ **[ocypus-screen](https://github.com/bobtale/ocypus-screen)**: my own driver and animated dashboard for a tiny
+  USB display, with system stats, videos and GIFs
 - 🃏 **Card game tooling**: deck-building helpers for trading card games
 - 🏋️ **[gym-check](https://github.com/bobtale/gym-check)**: turns workout exports into stats, as an offline-ready PWA
 
